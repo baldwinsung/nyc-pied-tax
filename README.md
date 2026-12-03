@@ -16,6 +16,8 @@ grepping a 36 MB file. It adds no new information and makes no judgment about an
 property or owner — in particular, **it cannot and does not identify who is
 subject to the non-primary-residence surcharge** (see below).
 
+<img src="screenshots/nyc-pied-tax.png" width="720" alt="search.py owner search">
+
 ## What's here
 
 | File | Purpose |
