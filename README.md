@@ -1,4 +1,13 @@
-# SimpleNYCPiedTax
+<p align="center">
+  <img src="screenshots/banner.png" alt="SimpleNYCPiedTax: An unofficial search index over NYC&#x27;s public supplemental roll." width="100%">
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-FTS5-003B57?logo=sqlite&logoColor=white">
+  <img alt="Unofficial" src="https://img.shields.io/badge/data-unofficial-d29922">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-8957e5"></a>
+</p>
 
 > ⚠️ **Unofficial. Use at your own risk. No warranties — the data may be wrong,
 > incomplete, or out of date.** Not affiliated with the City of New York or the
