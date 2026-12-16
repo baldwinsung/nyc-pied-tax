@@ -44,15 +44,13 @@ Two separate databases, one per roll — they have **different schemas**:
 ## Setup
 
 ```bash
-./fetch.sh                                             # download + unzip CSVs into data/
-python3 build_db.py data/tc1/supplemental_roll_TC1_2027.csv tc1.db \
-    data/tc1_master/PROPMAST_TC1_2027_FIN.txt          # 3rd arg joins in FMV (see below)
-python3 build_db.py data/tc2/supplemental_roll_TC2_2027.csv tc2.db
+curl -fsSL https://raw.githubusercontent.com/baldwinsung/nyc-pied-tax/main/install.sh | sh
 ```
 
-Only the Python standard library is required (`sqlite3`, built with FTS5).
-The `data/` downloads and `*.db` files are gitignored — regenerate them with the
-commands above.
+This downloads the project into `~/nyc-pied-tax` (set `NYC_PIED_TAX_DIR` for
+another folder), fetches the roll and builds `tc1.db` and `tc2.db`. It needs only
+`bash`, `curl`, `unzip` and the Python standard library (`sqlite3` with FTS5).
+Run the searches below from that folder.
 
 ### Why TC1 needs a join for FMV
 
