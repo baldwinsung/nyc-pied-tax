@@ -16,11 +16,13 @@ main() {  # the whole script is read before anything runs (curl | sh)
   cp -R "$tmp/nyc-pied-tax-main/." "$dir/"
   cd "$dir"
   bash ./fetch.sh
-  python3 build_db.py data/tc1/supplemental_roll_TC1_2027.csv tc1.db data/tc1_master/PROPMAST_TC1_2027_FIN.txt
-  python3 build_db.py data/tc2/supplemental_roll_TC2_2027.csv tc2.db
+  # DOF changes the case of these names between releases, so look them up
+  python3 build_db.py "$(csv tc1)" tc1.db data/tc1_master/PROPMAST_TC1_2027_FIN.txt
+  python3 build_db.py "$(csv tc2)" tc2.db
   printf '\nDone. Search with:\n  cd %s && python3 search.py tc2 "PEARL LLC"\n' "$dir"
 }
 
+csv() { find "data/$1" -iname "supplemental_roll_$1_2027.csv" | head -1; }
 die() { echo "install.sh: $1" >&2; exit 1; }
 
 main

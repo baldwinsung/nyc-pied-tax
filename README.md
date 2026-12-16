@@ -48,7 +48,7 @@ curl -fsSL https://raw.githubusercontent.com/baldwinsung/nyc-pied-tax/main/insta
 ```
 
 This downloads the project into `~/nyc-pied-tax` (set `NYC_PIED_TAX_DIR` for
-another folder), fetches the roll and builds `tc1.db` and `tc2.db`. It needs only
+another folder; allow about 2 GB of disk), fetches the roll and builds `tc1.db` and `tc2.db`. It needs only
 `bash`, `curl`, `unzip` and the Python standard library (`sqlite3` with FTS5).
 Run the searches below from that folder.
 
